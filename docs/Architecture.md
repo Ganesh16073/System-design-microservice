@@ -357,3 +357,5 @@ A new company, ABC Technologies, wants to start using our platform.
 This is a good starting point because it establishes the identity and company foundation needed by every other business workflow.
 
 **One architectural decision to settle before coding:** I recommend we implement the Auth Service first using Spring Boot, just as you did in your MarketFlow project, and then connect it to the Organization Service.&#x20;
+
+# chatgpt link https://chatgpt.com/s/t_6b2026b63cbc81918155215322bf5635
